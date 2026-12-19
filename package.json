@@ -1,0 +1,48 @@
+{
+  "name": "nestjs-mssql-orm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decorator-based SQL Server tables for NestJS: describe a table with @Table and @Column, inject it, bulk insert rows.",
+  "keywords": [
+    "nestjs",
+    "mssql",
+    "sql-server",
+    "orm",
+    "decorators",
+    "bulk-insert",
+    "typescript"
+  ],
+  "license": "GPL-3.0-only",
+  "author": "add-le",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/add-le/nestjs-mssql-orm.git"
+  },
+  "homepage": "https://github.com/add-le/nestjs-mssql-orm",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.json && node --test \"build/test/*.test.js\""
+  },
+  "peerDependencies": {
+    "@nestjs/common": ">=10.0.0 <13.0.0",
+    "mssql": ">=11.0.0 <13.0.0",
+    "reflect-metadata": ">=0.1.13 <0.3.0"
+  },
+  "devDependencies": {
+    "@nestjs/common": "12.7.3",
+    "@nestjs/core": "12.7.3",
+    "@types/mssql": "12.3.2",
+    "@types/node": "24.19.5",
+    "mssql": "12.8.9",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "typescript": "7.1.2"
+  }
+}
